@@ -1,3 +1,5 @@
+copypasted in Sep 2019 from https://github.com/bibanon-attic/realms-wiki/wiki/links
+
 [vidyagaemawards(http://vidyagaemawards.com)
 
 [12(http://123chan.org/rimages) (rage comics, was runned by an commited person)
