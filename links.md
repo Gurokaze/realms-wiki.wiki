@@ -6,13 +6,13 @@ http://vidyagaemawards.com (an award show with no budget, no skill and no hope t
 
 _dead_ http://123chan.org/rimages (rage comics, was runned by an commited person)
 
-http://www.4chanhouse.org
+http://www.4chanhouse.org booru
 
-https://www.4ct.org
+https://www.4ct.org yet another textboard
 
 http://analblaze.com (has some 4chan flashes somewhere)
 
-http://dir.vyrd.net (or whats left of it, lots of good stuff here, go on the wayback machine for the screencap archive, some of it was saved there)
+_dead_ http://dir.vyrd.net (or whats left of it, lots of good stuff here, go on the wayback machine for the screencap archive, some of it was saved there)
 
 https://web.archive.org/web/*/images.mackanzoor.com (apparently down since 2012, but may have been up for longer seeing as the vyrd.net admin only went MIA around oct of last year, lots of images,not sure of whats left)
 
@@ -22,50 +22,50 @@ http://bibanon.org (a group of people collecting "internet folklore", mainly *ch
 
 http://tanasinn.info/wiki/Complete_History_of_4chan (timeline of happenings that go on in 4chan, various anons constantly add new info)
 
-http://world2ch.org (info/wiki about the early days of 4chan and its parent chans)
+_dead_ http://world2ch.org (info/wiki about the early days of 4chan and its parent chans)
 
 http://web.archive.org/web/*/chanarchive.org
 
-http://web.archive.org/web/*/4chanarchive.org(last two are more or less the same site, basicly the first major thread archive, going back too 2007, threads were archived based on popularity/upvotes, living up to the "old" method of 4chan culture archiving)
+http://web.archive.org/web/*/4chanarchive.org (last two are more or less the same site, basicly the first major thread archive, going back too 2007, threads were archived based on popularity/upvotes, living up to the "old" method of 4chan culture archiving)
 
 https://nik.bot.nu
 http://4walled.org (theses are wallpaper scrapers who get their images from 4chan boards and other sources, both obtain a bulk of images from a previous site that did something similar)
 
 http://wiki.magicalgirlnoir.com/ (site which host info on an very popular series of threads)
 
-swfchan.com (an /f/ archive)
+http://swfchan.com (an /f/ archive)
 
 https://1d4chan.org/wiki/Main_Page (/tg/ wiki)
 
-http://4chansokuhou.blog.fc2.com/blog-category-5.html (some guy who translates 4chan threads to moonrunes hasn't been updated in a while)
+_dead_ http://4chansokuhou.blog.fc2.com/blog-category-5.html (some guy who translates 4chan threads to moonrunes hasn't been updated in a while)
 
 https://archive.org/details/InformationLibraryAll.7z (mostly images from infothreads)
 
-http://firstmonday.org/ojs/index.php/fm/article/view/3665/3055(some peer reviwed article about 4chan and anonymity)
+http://firstmonday.org/ojs/index.php/fm/article/view/3665/3055 (some peer reviwed article about 4chan and anonymity)
 
-https://implyingrigged.info/ (4chan cup wiki)
+https://implyingrigged.info/ (4chan cup wiki, a series of simulated soccer tournaments played on games from the Pro Evolution Soccer series)
 
 https://www.4chan.org/flash (Some flashes related to 4chan)
 
-https://partyvan.info
+_dead_ https://partyvan.info
 
-http://studionyami.com/penfifteen (an collection of very old hand archived 4chan threads dating back to 2004)
+_dead_ http://studionyami.com/penfifteen (an collection of very old hand archived 4chan threads dating back to 2004)
 
-http://no-info.no-ip.info (various 4chan stuff)
+_dead_ http://no-info.no-ip.info (various 4chan stuff)
 
 http://spcows.ae2t.net (some faggots site, somewhat chan related)
 
 http://planrawsto.blolol.com/Pix (open directory containing some 4chan images)
 
-http://420.thrashbarg.net (some guy posting images over the span of a decade and a half)
+_dead_ http://420.thrashbarg.net (some guy posting images over the span of a decade and a half)
 
-http://tv4chan.com (replace the first part of it with the of most boards, its a kinda archive, but is basically covered in ads, but maybe something could be sifted)
+_dead_ http://tv4chan.com (replace the first part of it with the of most boards, its a kinda archive, but is basically covered in ads, but maybe something could be sifted)
 
-http://dontclickthis.whatingods.name/ (i don't think 
+_dead_ http://dontclickthis.whatingods.name/ (i don't think 
 there is a need to explain this, the domain says it 
 all, 4chan related nonetheless)
 
-http://kaszpir.hlds.pl (4chan shit)
+http://kaszpir.hlds.pl (some 4chan shit)
 
 http://www.lurkmore.com (4chan wiki, not sure how it compares to ed though)
 
@@ -73,19 +73,17 @@ http://dankmaymays.com (/s4s/ collection of images)
 
 http://info.stylee32.net (online version of the information library, and the insta oldfag kit)
 
-http://zaloopa.slonique.net/
+http://zaloopa.slonique.net/ (open directory of some random shit)
 
-http://me-tan.wtfux.org/ (open directories hosting chan related stuff)
+_dead_ http://me-tan.wtfux.org/ (open directories hosting chan related stuff)
 
 https://archive.org/details/cromartie4chan (a single gif, not sure if even important or not)
 
-https://archive.org/details/4chanGatorsThread
+https://archive.org/details/4chanGatorsThread (some random single thread)
 
-https://archive.org/details/4chanirclogarchive
+https://archive.org/details/4chanirclogarchive (some random single thread)
 
-https://mega.co.nz/#F!bcF2mbpY!alnEtkqSx0ri93Ugs1RjUA (museum of /x/, a bunch of /x/ related stories and threads)
-
-http://bibanon.org/everything-shii-knows/ (a mirror of the now defuct everything shii knows, a wiki run by the formor mod of 4chan and current higher up on wikipedia, shii. this wiki actually inspired the creation of bibanon)
+_dead_ http://bibanon.org/everything-shii-knows/ (a mirror of the now defuct everything shii knows, a wiki run by the formor mod of 4chan and current higher up on wikipedia, shii. this wiki actually inspired the creation of bibanon)
 
 https://archive.org/details/DarringDooAndTheEndlessWastes
 https://archive.org/details/TILRedditRecapWedJun152016
