@@ -1,9 +1,10 @@
 copypasted in Sep 2019 from https://github.com/bibanon-attic/realms-wiki/wiki/links
+
 cleaned up, denoted dead links, added and updated descriptions
 
 http://vidyagaemawards.com (an award show with no budget, no skill and no hope that it would get anywhere. Created and run based entirely on the feedback of /v/)
 
-http://123chan.org/rimages _dead_(rage comics, was runned by an commited person)
+_dead_ http://123chan.org/rimages (rage comics, was runned by an commited person)
 
 http://www.4chanhouse.org
 
